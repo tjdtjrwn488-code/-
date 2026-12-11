@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 아케이드",
+  "description": "외부 API나 로그인 없이 단일 index.html에서 닉네임 입력 후 30초 동안 0.8초마다 등장하는 두더지를 잡아 최고점수와 랭킹을 기록하는 클래식 잔디밭 두더지 잡기 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
